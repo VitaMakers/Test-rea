@@ -291,11 +291,54 @@ aprovado, ajustes ou reprovado."
 > comentário por prancheta. É o paralelo do portal de aprovação da agência, mas
 > para marca própria — exatamente o "modo empresa" da Virtù.
 
-### Submenu de Análise (observado)
+### 14. Programar posts
 
-O grupo **ANÁLISE** tem pelo menos: **Instagram** (métricas da conta/posts),
-**Benchmarking** (comparação — provavelmente com concorrentes/referências) e
-**Relatórios**. _(Telas ainda não vistas em detalhe.)_
+Fila de agendamento. "N conteúdo aprovado para programar e M programados." Tiles:
+**Para programar · Programados · Agendados no Instagram.**
+
+- Card do conteúdo aprovado com checagens ("10 artes", "legenda"), campos **Dia** e
+  **Hora**, botão **Programar**, além de **"Baixar artes"** e **"Copiar legenda"**.
+- **Dica de melhor horário:** a partir dos próprios dados ("posts mais vistos saíram
+  entre 15h e 18h") e do Meta ("seguidores mais ativos às 19h, 21h, 17h, 13h").
+- **Publicação via Claude:** o texto da tela diz para, depois de programar, "pedir
+  no chat do Claude: 'agende os posts programados'" — o sistema leva cada post ao
+  **agendador oficial do Instagram**, que publica no horário, e o selo muda para
+  **Agendado**. "Você não precisa abrir o Meta."
+
+> Nota técnica interessante: o FG **usa o Claude + o agendador oficial do Instagram**
+> para publicar, em vez de um agendador próprio. Para a Virtù, o caminho recomendado
+> continua sendo a **API oficial da Meta** direto (sem depender de chat), mas é bom
+> ver que publicar pelo canal oficial é o que eles também fazem.
+
+### 15. Prévia do feed
+
+"A grade de \<mês> com todos os conteúdos do mês, do mais recente ao mais antigo,
+como vai aparecer no perfil." Mostra:
+
+- **Cartão do perfil:** @furtadoguerini, nº de posts no mês, seguidores, e as
+  **áreas do escritório** (Previdenciário · Médico · Trabalhista · Tributarista ·
+  Bancário).
+- **Grade do feed** (mosaico estilo Instagram) com cada arte e seu status/data.
+- **Contadores do mês:** no mês, em aprovação, aprovados, em produção, publicados.
+- **Prévias guardadas:** cada mês que passa fica **arquivado** (Outubro, Setembro…)
+  com a grade completa daquele mês.
+
+### 16. Análise — Instagram
+
+Dashboard de métricas que "lê os Insights do **Meta Business Suite** todos os dias"
+(mostra a última leitura). Seletor de período (7 a 90 dias, este mês, mês passado,
+personalizado) e **comparação com período anterior**. Blocos:
+
+- **Métricas:** visualizações, seguidores hoje, novos seguidores, deixaram de
+  seguir, interações, interações por conteúdo, engajamento, contas alcançadas,
+  visitas ao perfil, cliques no link — cada uma com variação % vs. período anterior.
+- **Publicação no período:** posts no feed, stories, reposts.
+- **Meta de posts do mês:** defina a meta e acompanhe (publicados / programados /
+  em produção), por mês.
+
+> Confirma o ponto forte do FG: **analytics de verdade**, lido automaticamente do
+> Meta, com comparação de período e **metas de publicação por mês**. As telas de
+> **Benchmarking** e **Relatórios** (mesmo grupo) ainda não foram vistas.
 
 ## O que já chama atenção para a Virtù
 
@@ -323,11 +366,12 @@ O grupo **ANÁLISE** tem pelo menos: **Instagram** (métricas da conta/posts),
 
 ## Ainda falta (aguardando do usuário)
 
-- Mais prints: Programar posts, Prévia do feed, E-mails da equipe, Checklist da
-  Kath, e as telas de Análise em detalhe (Instagram, Benchmarking, Relatórios).
+- Faltam poucas telas: **E-mails da equipe**, **Checklist da Kath**, e **Análise:
+  Benchmarking e Relatórios**.
   _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo,
   banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte,
-  Produção/Kanban, Estúdio de arte, Captação, Aprovação.)_
+  Produção/Kanban, Estúdio de arte, Captação, Aprovação, Programar posts, Prévia do
+  feed, Análise/Instagram.)_
 - O **texto** que o usuário vai enviar descrevendo o sistema.
 - Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
   "sistema FG").
