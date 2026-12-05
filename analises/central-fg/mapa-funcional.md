@@ -113,26 +113,65 @@ navegação, filtros **"Todas as datas"** e **"Todas as áreas"**, "+ Novo conte
 > campanhas**, dentro do calendário. Isso é ouro para quem cria conteúdo (dá pauta
 > pronta). Nem a Kiiru nem a Pautta mostraram isso tão explícito.
 
+### 5. Detalhe do conteúdo — painel "Post publicado"
+
+Abre como **painel lateral** ao clicar num conteúdo no Cronograma. É o formulário
+completo de um conteúdo, aqui já no estágio "Postado". Partes:
+
+- **Mídia publicada:** miniatura da arte; se for carrossel, mostra **1/5 … 5/5**;
+  se foto/reels, **1/1**. Botão **"Abrir no Instagram"**.
+- **Resultados do post** (métricas reais, por post): **visualizações, alcance,
+  interações, curtidas, comentários, compartilhamentos, salvamentos, seguidores
+  ganhos e tempo médio** (ex.: 1.092 views · 672 alcance · 67 interações · 46
+  curtidas · 1 h 50 min). Aviso: _"Números do próprio Instagram, atualizados todos
+  os dias pela leitura automática; última atualização em 3 nov. Não dá para editar
+  aqui."_ → **métricas lidas automaticamente da rede, só leitura.**
+- **Título do conteúdo** (nome interno, ex.: "Ele viu a FG nascer e hoje é quem faz
+  todas as áreas da casa funcionarem juntas.").
+- **Área** (tema editorial, por área do escritório: Trabalhista, Previdenciário,
+  Institucional…) e **Formato** (Reels, Carrossel, Foto…).
+- **Etapa** (Pauta/Produção/…/Postado), **Data de publicação** e **Horário**.
+- **Responsável** ("Buscar pessoa da equipe"; pode ficar "Ninguém definido").
+- **Roteiro, briefing ou texto da arte** ("Gancho, pontos principais e chamada
+  final").
+- **Legenda** com contador de caracteres (ex.: 297 / 2.200).
+- **Hashtags** (máx. 5; aviso "O Instagram aceita até 5 hashtags por post e 2.200
+  caracteres de legenda").
+- **Arte:** **Pedido de arte** com status (ex.: "Entregue") e **Link do arquivo
+  (Canva, Drive, Figma)** — a arte fica num link externo, não hospedada no sistema.
+- Ações: **Excluir · Cancelar · Salvar alterações.**
+
+> **Destaques para a Virtù:** (a) **métricas por post lidas automaticamente da rede**
+> e exibidas no card (inclui tempo médio e seguidores ganhos por post) — mais rico
+> que Kiiru/Pautta; (b) campo **Área** (tema editorial) além de Formato; (c) **arte
+> por link externo (Canva/Drive/Figma)** com status de "pedido de arte", em vez de
+> hospedar; (d) legenda e hashtags com os **limites do Instagram embutidos**.
+
 ## O que já chama atenção para a Virtù
 
 1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
    cliente externo no centro.
 2. **Analytics na primeira tela** (seguidores, alcance, engajamento, visualizações)
    — mais forte que as duas referências anteriores.
-3. **Banco de datas comemorativas / feriados / campanhas** no calendário — ideia a
+3. **Métricas por post lidas automaticamente da rede** (views, alcance, interações,
+   salvamentos, seguidores ganhos, tempo médio), só leitura, dentro do conteúdo.
+4. **Banco de datas comemorativas / feriados / campanhas** no calendário — ideia a
    incorporar (ajuda a gerar pauta).
-4. **Tarefas e anotações leves** (notas que viram tarefa, salvamento automático) —
+5. **Tarefas e anotações leves** (notas que viram tarefa, salvamento automático) —
    bom para equipes pequenas, complementa o Kanban.
-5. **Etapas próprias:** Banco de pautas → Produção → Estúdio de arte → Captação →
+6. **Conteúdo com "Área" (tema editorial) + Formato**, e **arte por link externo**
+   (Canva/Drive/Figma) com status de pedido de arte.
+7. **Etapas próprias:** Banco de pautas → Produção → Estúdio de arte → Captação →
    Aprovação → Programar posts → Prévia do feed. Um fluxo de marca própria.
-6. Itens específicos a entender melhor: **"Checklist da Kath"** (checklist pessoal
+8. Itens específicos a entender melhor: **"Checklist da Kath"** (checklist pessoal
    nomeado), **"E-mails da equipe"**, **"Aniversariantes"**.
 
 ## Ainda falta (aguardando do usuário)
 
-- Mais prints: Produção, Estúdio de arte, Captação, Banco de pautas, Aprovação,
-  Programar posts, Prévia do feed, E-mails da equipe, Aniversariantes, Checklist da
-  Kath, e as telas de Análise (Instagram etc.).
+- Mais prints: Produção (Kanban), Estúdio de arte, Captação, Banco de pautas,
+  Aprovação, Programar posts, Prévia do feed, E-mails da equipe, Aniversariantes,
+  Checklist da Kath, e as telas de Análise (Instagram etc.).
+  _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo.)_
 - O **texto** que o usuário vai enviar descrevendo o sistema.
 - Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
   "sistema FG").
