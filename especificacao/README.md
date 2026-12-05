@@ -5,7 +5,8 @@ faz, como os dados se organizam, quem pode o quê e em que ordem construir.
 Baseado nas análises em [`../analises/`](../analises/) (Kiiru e Pautta), mas é
 um **produto original** — nada de código, marca ou imagem de terceiros.
 
-> Status: rascunho para revisão. Nada aqui foi construído ainda.
+> Status: **desenho completo, pronto para análise.** Nada de código foi construído
+> ainda — isto é o projeto da casa inteiro, para você revisar antes de levantar a obra.
 
 ## Índice
 
@@ -15,6 +16,11 @@ um **produto original** — nada de código, marca ou imagem de terceiros.
 4. [Permissões e papéis](03-permissoes.md)
 5. [Automações e fluxos](04-automacoes-e-fluxos.md)
 6. [Decisões técnicas e roteiro](05-roadmap-tecnico.md)
+7. [Telas e navegação](06-telas-e-navegacao.md)
+8. [Jornadas de uso](07-jornadas.md)
+9. [Planos e preços](08-planos-e-precos.md)
+10. [LGPD e privacidade](09-lgpd-e-privacidade.md)
+11. [Glossário e decisões em aberto](10-glossario-e-decisoes.md)
 
 ## Visão
 
