@@ -253,6 +253,50 @@ aprovação."
 > Kiiru e a Pautta. Para a Virtù isso pode ser um **grande atrativo** — mas é
 > pesado de construir; provavelmente fase posterior, opcional por workspace.
 
+### 12. Captação (gravações com os advogados)
+
+"As gravações com os advogados: quando, onde, o que vai ser gravado e o checklist
+de equipamento." Botão "+ Agendar captação".
+
+- **Próximas:** card da gravação com data, advogado (ex.: "Gabriela Capucho"),
+  status (Agendada), horário, local, área, convidados, **conteúdos que serão
+  gravados** (lista de posts) e um **checklist de gravação** (ex.: 3/6). Botões
+  "Abrir" e "Marcar como gravada".
+- **Agendar captação** (painel): data, **advogado(a)** que vai gravar, **área**,
+  **duração**, **local**, **roteiro e observações** (ordem das gravações,
+  falas-chave, figurino), **conteúdos gravados nesta captação** (seleção dos posts),
+  e **convite por e-mail** com integração ao **Google Agenda** ("Enviar convite
+  pela agenda" preenche data/local/pauta/convidados) e **Gmail**. A lista de e-mails
+  vem de **E-mails da equipe**.
+
+> Liga a produção à **realidade de quem grava**: agenda a gravação, amarra os
+> conteúdos àquela sessão e convida pela agenda do Google. Específico de quem
+> produz vídeo com porta-vozes (advogados, médicos, especialistas).
+
+### 13. Aprovação (revisão interna)
+
+"N conteúdos esperando revisão. Veja os arquivos da arte, comente e marque como
+aprovado, ajustes ou reprovado."
+
+- **Fila de conteúdos** a revisar, cada um com área, formato e data de publicação,
+  e "enviado há X".
+- **Arquivos da arte** (grade com as N pranchetas do carrossel) + "Adicionar
+  arquivos".
+- **Comentários de ajustes:** texto para a equipe, com **escopo** ("Sobre o post
+  todo" ou uma prancheta específica).
+- Decisão: **aprovado / ajustes / reprovado** (o fluxo volta para produção se pede
+  ajuste).
+
+> É a aprovação **interna** (a "fila dos advogados" vista na Produção), com
+> comentário por prancheta. É o paralelo do portal de aprovação da agência, mas
+> para marca própria — exatamente o "modo empresa" da Virtù.
+
+### Submenu de Análise (observado)
+
+O grupo **ANÁLISE** tem pelo menos: **Instagram** (métricas da conta/posts),
+**Benchmarking** (comparação — provavelmente com concorrentes/referências) e
+**Relatórios**. _(Telas ainda não vistas em detalhe.)_
+
 ## O que já chama atenção para a Virtù
 
 1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
@@ -279,11 +323,11 @@ aprovação."
 
 ## Ainda falta (aguardando do usuário)
 
-- Mais prints: Captação, Aprovação, Programar posts, Prévia do feed, E-mails da
-  equipe, Checklist da Kath, e as telas de Análise (Instagram etc.).
+- Mais prints: Programar posts, Prévia do feed, E-mails da equipe, Checklist da
+  Kath, e as telas de Análise em detalhe (Instagram, Benchmarking, Relatórios).
   _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo,
   banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte,
-  Produção/Kanban, Estúdio de arte.)_
+  Produção/Kanban, Estúdio de arte, Captação, Aprovação.)_
 - O **texto** que o usuário vai enviar descrevendo o sistema.
 - Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
   "sistema FG").
