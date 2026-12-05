@@ -1,0 +1,138 @@
+# Central de Conteúdo FG (Furtado Guerini) — mapa funcional
+
+Terceiro sistema de referência, recebido como **vídeo + prints** (o dono não tem
+link nem login de teste para dar). Esta análise é feita **a partir de capturas de
+tela** — não houve acesso ao código nem ao sistema rodando. Descreve o que aparece
+nas imagens, com palavras nossas. Nenhuma marca ou imagem de terceiros é copiada
+para o nosso produto.
+
+> **Status: em andamento.** Baseado nas 5 primeiras imagens. O usuário vai enviar
+> mais prints e um texto; quando ele avisar que terminou, fecho a análise.
+
+## O que é
+
+Um **sistema interno de produção de conteúdo de uma única marca** — o escritório de
+advocacia Furtado Guerini. Não é ferramenta de agência com vários clientes: é a
+**própria empresa cuidando das próprias redes** com uma equipe interna (Talita,
+Kathelley etc.). Ou seja, é o caso de uso **"modo empresa"** que a Virtù quer
+atender e que a Kiiru e a Pautta não fazem bem.
+
+Nome do produto interno: **"Central de Conteúdo FG"**.
+
+## Primeira impressão de design
+
+- **Identidade corporativa:** azul-marinho forte como cor de marca, fundo claro,
+  **títulos display enormes e em negrito** ("Boa tarde, Talita.", "Novembro de
+  2026."). Tom acolhedor e direto.
+- **Cards:** brancos e arredondados; um card de destaque (Seguidores) em
+  azul-marinho escuro, os demais claros. Chips/legendas coloridas por status.
+- **Sensação:** mais **enxuto e amigável** que a Kiiru/Pautta — pensado para uma
+  equipe pequena de marca própria, não para operação pesada de agência.
+
+## Menu lateral (observado)
+
+**GERAL**
+
+- Visão geral
+- Tarefas e anotações
+- Checklist da Kath _(badge de pendências; parece um checklist pessoal nomeado)_
+- Cronograma
+- Banco de pautas _(contador — ex.: 4)_
+- Produção
+- Estúdio de arte
+- Captação _(contador — ex.: 1)_
+- E-mails da equipe
+- Aniversariantes
+- Aprovação _(contador — ex.: 2)_
+- Programar posts
+- Prévia do feed
+
+**ANÁLISE**
+
+- Instagram _(métricas da rede; provavelmente outras redes abaixo)_
+
+## Telas vistas
+
+### 1. Visão geral (dashboard)
+
+Abre com saudação ("Boa tarde, Talita.") e um resumo do dia ("Nada marcado para
+hoje e 2 conteúdos esperando aprovação"). Busca de pautas/legendas e botão
+**"+ Novo conteúdo"**. Blocos:
+
+- **Seguidores** (alternador 7 / 14 / 30 dias): total hoje (693), novos no período
+  (+10, com variação %), quantos deixaram de seguir (−22 em 28 dias) e um gráfico
+  de barras "novos seguidores por dia". _Analytics logo na primeira tela — mais
+  forte que Kiiru/Pautta nesse ponto._
+- **Alcance** (7 / 14 / 30 dias): contas alcançadas (4.400, ▲29,4%), engajamento
+  (10,5%, ▼1,4 p.p.), interações (595, ▲28,5%), visualizações (18 mil, ▲74%), com
+  gráfico de linha comparando duas semanas e **"Comparar outras datas"**.
+- **Para fazer:** lista rápida de tarefas, com "Abrir →"; quando vazia, "Tudo feito
+  por aqui."
+- **Calendário** do mês (ex.: Outubro/Novembro 2026) com **pontinhos** nos dias que
+  têm conteúdo, navegação de mês e botão **"+ Nova pauta"**; ícone de câmera
+  (captação?).
+- Rodapé: **"Fluxo do mês"** (Abrir produção →) e **"Mês no feed"** (prévia por mês).
+
+### 2. Tarefas e anotações
+
+Lista leve com três seções e contadores ("0 para fazer · 1 feita"):
+
+- **Para fazer:** cada linha é uma tarefa; na barra ficam **responsável**, **data
+  (com calendário)** e **lixeira**. Dica de uso: "Enter adiciona e já abre a próxima
+  linha. Toque no texto para escrever uma observação ou pôr um horário."
+- **Feitos:** tarefas concluídas (riscadas), com quem fez e a data (ex.: "Escrever
+  roteiro para o direito trabalhista" — TC Talita, 11 nov).
+- **Ideias e anotações:** brainstorming solto; "Toque numa anotação para escrever
+  mais, pôr data e horário ou **passar para as tarefas**."
+
+> UX bem simples e rápida, estilo bloco de notas com responsável e data. Bom
+> contraponto ao Kanban pesado.
+
+### 3. Tarefa expandida
+
+Ao abrir uma tarefa: título, responsável (avatar + nome, ex.: "Kathelley
+Alexandre"), data por extenso ("Terça, 17 de novembro"), "criada agora há pouco".
+Campo **OBSERVAÇÃO** (texto livre) e **Horário** (hh:mm). **"Salvo automaticamente"**
+e botão **Fechar**. _Salvamento automático e edição inline, sem formulário pesado._
+
+### 4. Cronograma (calendário editorial)
+
+Título do mês gigante ("Novembro de 2026."), resumo ("2 conteúdos planejados e 1
+captação agendada. Clique em um dia para criar um conteúdo nele."). Busca, "Hoje",
+navegação, filtros **"Todas as datas"** e **"Todas as áreas"**, "+ Novo conteúdo".
+
+- **Legenda por status:** Pauta · Produção · Pronto · Aprovação · Aprovado · Postado
+  · Captação · Aniversário · Feriado · Data comemorativa (cada um com cor).
+- **Campanhas do mês:** faixa com a campanha (ex.: "Novembro Azul — câncer de
+  próstata e saúde do homem").
+- **Grade do mês** com, em cada dia, as **datas comemorativas** já preenchidas (Dia
+  Mundial do Veganismo, Finados, Dia do Cinema Brasileiro…), além de captações
+  agendadas (ex.: "14:00 Captação · Gabriela…") e conteúdos.
+
+> **Destaque forte:** um **banco embutido de datas comemorativas, feriados e
+> campanhas**, dentro do calendário. Isso é ouro para quem cria conteúdo (dá pauta
+> pronta). Nem a Kiiru nem a Pautta mostraram isso tão explícito.
+
+## O que já chama atenção para a Virtù
+
+1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
+   cliente externo no centro.
+2. **Analytics na primeira tela** (seguidores, alcance, engajamento, visualizações)
+   — mais forte que as duas referências anteriores.
+3. **Banco de datas comemorativas / feriados / campanhas** no calendário — ideia a
+   incorporar (ajuda a gerar pauta).
+4. **Tarefas e anotações leves** (notas que viram tarefa, salvamento automático) —
+   bom para equipes pequenas, complementa o Kanban.
+5. **Etapas próprias:** Banco de pautas → Produção → Estúdio de arte → Captação →
+   Aprovação → Programar posts → Prévia do feed. Um fluxo de marca própria.
+6. Itens específicos a entender melhor: **"Checklist da Kath"** (checklist pessoal
+   nomeado), **"E-mails da equipe"**, **"Aniversariantes"**.
+
+## Ainda falta (aguardando do usuário)
+
+- Mais prints: Produção, Estúdio de arte, Captação, Banco de pautas, Aprovação,
+  Programar posts, Prévia do feed, E-mails da equipe, Aniversariantes, Checklist da
+  Kath, e as telas de Análise (Instagram etc.).
+- O **texto** que o usuário vai enviar descrevendo o sistema.
+- Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
+  "sistema FG").
