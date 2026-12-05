@@ -147,6 +147,62 @@ completo de um conteúdo, aqui já no estágio "Postado". Partes:
 > por link externo (Canva/Drive/Figma)** com status de "pedido de arte", em vez de
 > hospedar; (d) legenda e hashtags com os **limites do Instagram embutidos**.
 
+### 6. Banco de datas comemorativas (dentro do Cronograma)
+
+Tela "Datas de \<mês>" com o **total de datas do mês** (ex.: "103 DATAS" em
+outubro). No topo, **"Campanhas do mês"** (ex.: "Outubro Rosa — câncer de mama").
+Em seguida, a lista dia a dia: cada data tem o **dia + dia da semana**, o nome
+("Dia Internacional e Nacional da Pessoa Idosa", "Dia Mundial do Dentista"…) e
+**categorias coloridas** — algumas genéricas ("Data mundial", "Data sazonal") e
+outras ligadas às **áreas do escritório** ("Previdenciário", "Médico"). Cada linha
+tem um botão **"+ Pauta"** que transforma a data numa pauta.
+
+> **Isto é o diferencial mais claro do FG:** um **banco rico de datas
+> comemorativas/campanhas** (100+ por mês), já **categorizado por área**, com um
+> clique para virar pauta. Resolve o "sobre o que postar" — muito valioso, vale
+> levar para a Virtù.
+
+### 7. Aniversariantes
+
+Tela "Aniversariantes de \<mês>". Dois blocos:
+
+- **Aniversários** (do mês): pessoa + data (ex.: "26 QUI — Amanda Loss Vieira") com
+  botão **"+ Criar story"** (gera um story de parabéns e já joga no cronograma).
+- **Tempo de casa** (pela data de admissão): ex.: "24 TER — Kalebe, 1 ano de FG",
+  também com "+ Criar story".
+- **2026 mês a mês:** cards por mês com quem faz aniversário.
+
+> É sobre a **equipe interna** (cultura da empresa): aniversários e tempo de casa
+> viram conteúdo com um clique. Combina com o "modo empresa".
+
+### 8. Banco de pautas
+
+Backlog de ideias. "N ideias guardadas, separadas pelas áreas do escritório.
+Quando uma pauta for para produção, ela segue para o quadro de Produção."
+
+- **Adição rápida:** campo "Ideia de pauta" + **Área** + **Formato** + "Adicionar
+  pauta". Também há **"Pauta detalhada"**.
+- **Agrupado por área** (colapsável), com contador: Institucional (4),
+  Previdenciário (0), Médico (0), Trabalhista (0)… Cada ideia mostra o **formato**
+  (Carrossel/Reels), se tem data, e botões **"Abrir"** e **"Produzir →"** (manda
+  para o quadro de Produção).
+- Ordenação "Mais recentes".
+
+### 9. Editar conteúdo / fluxo de arte
+
+O editor da pauta/conteúdo (painel lateral "Editar conteúdo") repete os campos do
+detalhe do post e detalha a parte de **Arte**:
+
+- **Pedido de arte** com status (ex.: "Sem pedido", "Entregue").
+- **Link do arquivo** (Canva, Drive, Figma).
+- **Briefing para o design** ("Formato, número de lâminas, referências, textos").
+- Botão **"Criar a arte no Estúdio"** → conecta com o módulo **Estúdio de arte**.
+- **Arquivos da arte**.
+
+> Mostra como os módulos se ligam: a pauta nasce no **Banco de pautas**, vira
+> produção, pede arte que pode ser feita no **Estúdio de arte** ou vir de link
+> externo, e segue para aprovação/programação.
+
 ## O que já chama atenção para a Virtù
 
 1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
@@ -168,10 +224,11 @@ completo de um conteúdo, aqui já no estágio "Postado". Partes:
 
 ## Ainda falta (aguardando do usuário)
 
-- Mais prints: Produção (Kanban), Estúdio de arte, Captação, Banco de pautas,
-  Aprovação, Programar posts, Prévia do feed, E-mails da equipe, Aniversariantes,
-  Checklist da Kath, e as telas de Análise (Instagram etc.).
-  _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo.)_
+- Mais prints: Produção (Kanban), Estúdio de arte, Captação, Aprovação, Programar
+  posts, Prévia do feed, E-mails da equipe, Checklist da Kath, e as telas de
+  Análise (Instagram etc.).
+  _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo,
+  banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte.)_
 - O **texto** que o usuário vai enviar descrevendo o sistema.
 - Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
   "sistema FG").
