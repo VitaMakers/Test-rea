@@ -203,6 +203,56 @@ detalhe do post e detalha a parte de **Arte**:
 > produção, pede arte que pode ser feita no **Estúdio de arte** ou vir de link
 > externo, e segue para aprovação/programação.
 
+### 10. Produção (Kanban)
+
+O quadro de produção. "Cada conteúdo anda da pauta até o post publicado. Arraste os
+cards entre as etapas ou use a seta para avançar. **Na etapa Aprovação, o post entra
+na fila dos advogados.**" Filtros: Todas as áreas / Todos os formatos / Qualquer
+data.
+
+- **Colunas:** Pauta → Produção → Pronto → Aprovação → Aprovado (→ depois agendado/
+  postado).
+- **Cards:** título, área (ex.: Institucional), formato (Carrossel/Reels), data e
+  **status da arte** ("Arte: entregue"); botão "Abrir" e **seta para avançar** de
+  etapa.
+
+> A aprovação aqui é **interna e por especialista**: o post vai para a "fila dos
+> advogados" aprovarem (o jurídico valida o conteúdo). É o equivalente da aprovação
+> do cliente, mas dentro da própria empresa — reforça o modo empresa da Virtù.
+
+### 11. Estúdio de arte (gerador de carrosséis com IA) — o grande diferencial
+
+Um **editor de design embutido** no sistema. "Cole o texto e o estúdio monta o
+carrossel nos layouts da FG. Depois é só ajustar nas pranchetas e mandar para a
+aprovação."
+
+- **Criar com IA:** cola o texto/roteiro/tema e gera um carrossel. Opções:
+  **Pranchetas** (quantas, ou "o estúdio decide"), **Linha visual** ("misturar
+  tudo" ou um estilo), **Área (cores)** (paleta por área/"perfil oficial"), e
+  **Ligar ao conteúdo** (associa a uma pauta). Também "Começar em branco".
+- **Sintaxe de marcação** no texto: `==palavra==` (caixa de destaque), `"palavra"`
+  (cor de destaque), `~~palavra~~` (riscado), `**palavra**` (negrito).
+- **Layouts da FG:** **26 modelos** de carrossel nomeados (foto cheia com manchete,
+  capa de revista, pôster com cantos, letras gigantes, foto no círculo, cor
+  chapada, frase com ponto, marca-texto, lista gigante, foto emoldurada, perfil do
+  especialista, pílulas, metade cor e metade foto, painel de vidro, "voto &
+  leitura"…). A IA mistura ou usa um só.
+- **Fonte da marca:** upload de fonte própria (OTF/TTF/WOFF/WOFF2) com peso; sem
+  ela, cai para uma fonte padrão (Inter Tight).
+- **Quem acessa o estúdio:** controle de acesso por pessoa.
+- **Editor de pranchetas** (tipo mini-Canva, por slide): navega prancheta 1..N,
+  duplica/exclui; escolhe **Layout** (ex.: "Capa com foto"), **Fundo** e **Cor de
+  destaque** numa **paleta de marca**, **tamanho dos textos**, **trocar/tirar foto**
+  e **enquadramento** horizontal/vertical. "Clique num texto para achar o campo;
+  dois cliques para escrever direto na prancheta." Exporta (Baixar PDF/PNG).
+- **Projetos:** lista de carrosséis salvos (ex.: "Modelo · voto & leitura", 10
+  pranchetas).
+
+> **Diferencial forte:** a FG **produz a arte dentro do sistema**, com IA + kit de
+> marca (layouts, fontes, paleta), em vez de só linkar Canva/Drive/Figma como a
+> Kiiru e a Pautta. Para a Virtù isso pode ser um **grande atrativo** — mas é
+> pesado de construir; provavelmente fase posterior, opcional por workspace.
+
 ## O que já chama atenção para a Virtù
 
 1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
@@ -217,18 +267,23 @@ detalhe do post e detalha a parte de **Arte**:
    bom para equipes pequenas, complementa o Kanban.
 6. **Conteúdo com "Área" (tema editorial) + Formato**, e **arte por link externo**
    (Canva/Drive/Figma) com status de pedido de arte.
-7. **Etapas próprias:** Banco de pautas → Produção → Estúdio de arte → Captação →
-   Aprovação → Programar posts → Prévia do feed. Um fluxo de marca própria.
-8. Itens específicos a entender melhor: **"Checklist da Kath"** (checklist pessoal
-   nomeado), **"E-mails da equipe"**, **"Aniversariantes"**.
+7. **Estúdio de arte com IA embutido:** gera carrossel a partir de texto, com
+   layouts, fontes e paleta da marca, e editor de pranchetas tipo mini-Canva. É o
+   diferencial mais pesado do FG — a arte nasce dentro do sistema, não só em link.
+8. **Aprovação interna por especialista** ("fila dos advogados") — o equivalente da
+   aprovação do cliente, mas dentro da empresa.
+9. **Etapas próprias:** Banco de pautas → Produção (Pauta→Produção→Pronto→Aprovação
+   →Aprovado) → Programar posts → Prévia do feed. Um fluxo de marca própria.
+10. Itens específicos a entender melhor: **"Checklist da Kath"** (checklist pessoal
+    nomeado), **"E-mails da equipe"**, **Captação**.
 
 ## Ainda falta (aguardando do usuário)
 
-- Mais prints: Produção (Kanban), Estúdio de arte, Captação, Aprovação, Programar
-  posts, Prévia do feed, E-mails da equipe, Checklist da Kath, e as telas de
-  Análise (Instagram etc.).
+- Mais prints: Captação, Aprovação, Programar posts, Prévia do feed, E-mails da
+  equipe, Checklist da Kath, e as telas de Análise (Instagram etc.).
   _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo,
-  banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte.)_
+  banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte,
+  Produção/Kanban, Estúdio de arte.)_
 - O **texto** que o usuário vai enviar descrevendo o sistema.
 - Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
   "sistema FG").
