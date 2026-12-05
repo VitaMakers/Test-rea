@@ -335,6 +335,21 @@ personalizado) e **comparação com período anterior**. Blocos:
 - **Publicação no período:** posts no feed, stories, reposts.
 - **Meta de posts do mês:** defina a meta e acompanhe (publicados / programados /
   em produção), por mês.
+- **Desempenho por horário e por dia da semana:** média de visualizações/alcance por
+  faixa de horário (06h-09h … 21h-00h) e por dia (Dom…Sáb), com quantos conteúdos
+  entraram em cada um.
+- **Horário ativo segundo a Meta:** picos de seguidores ativos por semana, guardados
+  a cada leitura.
+- **Conteúdos mais vistos** e **stories mais vistos** (ranking com alcance e
+  interações).
+- **Público:** faixa etária e gênero, **cidades** (ex.: Vila Velha, Vitória,
+  Serra…), países e idioma.
+- **Por formato:** tabela Reels / Carrosséis / Posts estáticos / Stories com
+  publicados, alcance, alcance médio e visualizações (com comparação).
+- **Gráficos por dia:** visualizações, contas alcançadas, interações e novos
+  seguidores por dia (período escolhido × comparado).
+- **Fonte:** Meta Business Suite — Insights do Instagram (engajamento = interações ÷
+  alcance diário).
 
 > Confirma o ponto forte do FG: **analytics de verdade**, lido automaticamente do
 > Meta, com comparação de período e **metas de publicação por mês**. As telas de
