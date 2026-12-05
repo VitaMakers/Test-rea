@@ -6,8 +6,15 @@ tela** — não houve acesso ao código nem ao sistema rodando. Descreve o que a
 nas imagens, com palavras nossas. Nenhuma marca ou imagem de terceiros é copiada
 para o nosso produto.
 
-> **Status: em andamento.** Baseado nas 5 primeiras imagens. O usuário vai enviar
-> mais prints e um texto; quando ele avisar que terminou, fecho a análise.
+> **Status: completo.** Baseado em **35 prints** + a **transcrição do áudio** da
+> criadora. Das 16 telas do menu, 14 foram vistas; **Benchmarking** e **Relatórios**
+> não têm print, mas a criadora explicou no áudio o que fazem (resumido abaixo).
+>
+> **Observação importante da criadora:** o sistema **foi construído com IA (o
+> Claude), está em teste**, e por ora atende **só o perfil institucional** do
+> escritório. A FG tem **5 perfis** (Previdenciário, Médico, Trabalhista,
+> Tributarista, Bancário) e ela pretende criar variações para cada um — ou seja, o
+> caso real é **multi-perfil dentro da mesma empresa**.
 
 ## O que é
 
@@ -355,6 +362,55 @@ personalizado) e **comparação com período anterior**. Blocos:
 > Meta, com comparação de período e **metas de publicação por mês**. As telas de
 > **Benchmarking** e **Relatórios** (mesmo grupo) ainda não foram vistas.
 
+### 17. Telas explicadas só pelo áudio (sem print)
+
+- **E-mails da equipe:** lista de e-mails da equipe, usada pelos convites (a
+  Captação envia o convite direto para o e-mail da pessoa a partir daqui).
+- **Checklist da Kath:** o "para fazer / checklist" **pessoal** da criadora (um
+  "Trello para mim"), separado das tarefas gerais.
+- **Benchmarking:** área para **analisar os concorrentes** — o que eles estão
+  fazendo. (A criadora não abriu a tela.)
+- **Relatórios:** **emitir um relatório** de tudo que foi feito no período — o que
+  foi publicado, produzido, o engajamento do mês etc.
+
+## Visão da criadora (resumo da transcrição)
+
+A criadora trabalha com redes sociais há ~10 anos e hoje cuida das redes de um
+escritório de advocacia. A dor central: **tudo vivia espalhado** — conteúdo no
+Canva/Google Docs/planilha/WhatsApp, métricas no Meta/Instagram, relatório em outro
+lugar, arte no Canva, tarefas no Trello/ClickUp. A Central reúne **tudo num lugar
+só**.
+
+Pontos que ela destacou:
+
+- **IA para organizar, não só criar.** A tese dela: IA no marketing não serve só
+  para legenda/post/ideia, serve para **organizar o fluxo** de uma equipe. O sistema
+  foi **construído com o Claude** e está **em teste**.
+- **Endomarketing conta:** aniversários e tempo de casa viram arte para o grupo
+  interno / mimo (bolo na mesa). Antes ficava numa planilha da Controladoria.
+- **Banco de pautas é de toda a empresa:** qualquer pessoa da FG pode sugerir pauta
+  com ideia de roteiro; o marketing decide produzir ou não.
+- **Estúdio de arte = "canvas interno com minhas cores, modelos e layouts".**
+- **Aprovação com acesso restrito:** ela **compartilha só a página de aprovação** com
+  quem aprova (os coordenadores; cita "o Armando"). O aprovador vê o carrossel + a
+  legenda, **comenta** (na legenda, na arte ou no post todo) e **aprova/reprova**.
+- **Programar via Claude:** depois de deixar tudo pronto, ela pede ao Claude "agende
+  os posts que estão programados".
+- **Prévia do feed por estética:** gosta de ver como o feed vai ficar e trocar capas.
+- **Multi-perfil:** hoje é só o **institucional**; vai replicar para os **5 perfis**
+  do escritório.
+
+> **Leituras para a Virtù:**
+>
+> 1. O discurso dela é **exatamente a promessa da Virtù**: "tudo num lugar só" +
+>    IA para organizar. Bom para posicionamento.
+> 2. **Multi-perfil dentro da mesma empresa** (5 perfis) → no modo empresa, a Virtù
+>    deve permitir **mais de uma marca/perfil** no mesmo workspace, não só uma.
+> 3. **Compartilhar só uma página** (a de aprovação) com um aprovador externo à
+>    equipe → confirma a necessidade de **acesso granular por tela/papel**.
+> 4. **Endomarketing** (aniversários/tempo de casa → arte) é um módulo simpático e
+>    barato que diferencia no modo empresa.
+
 ## O que já chama atenção para a Virtù
 
 1. **Valida o "modo empresa"** da Virtù: marca única, equipe interna, sem portal de
@@ -381,12 +437,12 @@ personalizado) e **comparação com período anterior**. Blocos:
 
 ## Ainda falta (aguardando do usuário)
 
-- Faltam poucas telas: **E-mails da equipe**, **Checklist da Kath**, e **Análise:
-  Benchmarking e Relatórios**.
-  _(Já vistos: Visão geral, Tarefas e anotações, Cronograma, detalhe do conteúdo,
-  banco de datas comemorativas, Aniversariantes, Banco de pautas, editor de arte,
-  Produção/Kanban, Estúdio de arte, Captação, Aprovação, Programar posts, Prévia do
-  feed, Análise/Instagram.)_
-- O **texto** que o usuário vai enviar descrevendo o sistema.
-- Confirmar nome que vamos usar para referenciar ("Central de Conteúdo FG" /
-  "sistema FG").
+- **Nada essencial do FG.** As 14 telas com print estão mapeadas e as 4 telas
+  sem print (**E-mails da equipe**, **Checklist da Kath**, **Benchmarking**,
+  **Relatórios**) ficaram explicadas pelo áudio da criadora. O mapa do terceiro
+  sistema está **completo** para fins de análise.
+- O **texto** que o usuário disse que ainda vai enviar ("quando terminar tudo eu
+  aviso que terminou"). **Enquanto esse aviso não chega, não começamos a criar a
+  Virtù** — só consolidar/analisar referência.
+- Quando o usuário avisar que terminou: fechar o **comparativo de três vias**
+  (Kiiru × Pautta × FG) e bater o martelo nas decisões em aberto antes de construir.
