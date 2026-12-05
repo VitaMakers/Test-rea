@@ -21,7 +21,8 @@ um **produto original** — nada de código, marca ou imagem de terceiros.
 9. [Planos e preços](08-planos-e-precos.md)
 10. [LGPD e privacidade](09-lgpd-e-privacidade.md)
 11. [Glossário e decisões em aberto](10-glossario-e-decisoes.md)
-12. [**Lista mestre de funções — para validar**](11-lista-mestre-funcoes.md)
+12. [**Lista mestre de funções — validada**](11-lista-mestre-funcoes.md)
+13. [Identidade visual](12-identidade-visual.md)
 
 ## Visão
 
