@@ -398,3 +398,18 @@ ações rápidas (Produção, Calendário, Faturamento, Grupos WhatsApp).
 
 - No MVP, **"conectar" = cadastro/referência** (guardamos @ e status), e a
   **conexão real + publicação** fica para a fase 4. Confirmar que começamos assim.
+
+### ✅ Construído (subido no sistema)
+
+- Página do cliente `/app/[ws]/marcas/[brand]`: números, atalhos, Integrações,
+  Portal e Feed. Cards da lista de marcas agora abrem o detalhe.
+- Registro de redes por cliente (9 redes + GA4 e Search Console) — cadastro de
+  referência (@ + link). Tabela `brand_social_accounts` (migration 0004).
+- Portal individual: link + PIN, página pública `/portal/[token]` só leitura via
+  RPC `portal_view`. Tabela `client_portals` + RPCs (migration 0005).
+- Feed individual em grade.
+- `docs/INTEGRACOES.md` no repo virtu: guia da fase 4 (OAuth/publicação real).
+- Pendente p/ ativar no banco: rodar SQL 0004+0005 no Supabase.
+- Fase 4 (com o dono): criar apps Meta/TikTok/YouTube/LinkedIn/Google Meu Negócio,
+  entregar ID+Secret; eu ligo os botões "Conectar" e testamos publicação com
+  autorização explícita.
