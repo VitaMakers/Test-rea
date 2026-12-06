@@ -175,3 +175,10 @@ mensal: o "o que cada pessoa faz em cada dia da semana".
 1. "**Geral**" e "**Administrativo**" — descobrir o que são (ver próximas telas).
 2. Mantemos gamificação **agrupada** (1 módulo) ou **separada** (3 itens)?
 3. "**Criação**" é o estúdio de arte (fazer post/carrossel dentro do sistema)?
+
+### Respostas do dono (parcial)
+
+- **Administrativo** = **tem financeiro, mas não só isso** (há outros itens
+  dentro; detalhar quando vier a tela). → provável casa de Financeiro +
+  Configurações/Admin do workspace.
+- **Geral** = o dono vai verificar o que é. (pendente)
