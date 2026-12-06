@@ -61,3 +61,117 @@ automática para o colaborador responsável**; **aprovado → posts são agendad
    "responsável"? (quem produziu? um campo de responsável no conteúdo?)
 4. **Chat por conteúdo**: cliente participa do chat ou só a equipe? O cliente vê
    histórico de ajustes anteriores?
+
+---
+
+## Tela 02 — Visão de cronograma semanal (gestão de demandas)
+
+**Imagem:** foto do Pautta de outra empresa ("GRUPO ≠ DON"). Menu lateral
+ilegível na foto — **não registrado** para não chutar. Frase-chave do dono:
+"fazemos toda a gestão de tarefas atribuindo cada demanda aos seus respectivos
+[responsáveis]".
+
+### O que é
+
+Uma **visão de cronograma por semana**, com **colunas = dias** e, em cada dia,
+uma pilha de **demandas** (tarefas/conteúdos), cada uma com responsável e
+status. É uma terceira forma de ver a produção, além do Kanban e do calendário
+mensal: o "o que cada pessoa faz em cada dia da semana".
+
+### O que dá pra ver com segurança
+
+- Workspace com **vários quadros/planos** no topo (abas: Pauta, Planilhas Ágil,
+  Don Educação, Planilhas Edu).
+- **Ciclos nomeados por mês** ("Ciclo 11 / Novembro") e **semanas** (Semana 3,
+  Semana 4); cabeçalho de período (25/11).
+- **Colunas por dia** (Segunda 16, Terça 17, Quinta 18, Quinta 19…) com várias
+  demandas listadas em cada dia.
+- Cada demanda tem **marcador colorido / avatar** (responsável) e pílulas de
+  status.
+- **Busca global** ("buscar em tudo").
+
+### Módulo(s) da Virtù
+
+- **Produção** (nova **visão semana/cronograma**, além de Kanban e lista).
+- **Tarefas** (demanda = tarefa com responsável e dia).
+- Usa **Ciclos nomeados** (já na lista mestre, seção 3) e **responsável**.
+
+### Status
+
+- ✅ Kanban e calendário mensal.
+- 🔨 **Visão semana/cronograma** (colunas por dia, demandas empilhadas).
+- 🔨 **Responsável** por conteúdo/demanda (campo que ainda não existe).
+- 🔨 **Ciclos** nomeados (Outubro/Novembro…) para agrupar o período.
+- ❓ **Vários quadros/planos por workspace** (ex.: "Pauta" vs "Planilhas"),
+  em vez de um único quadro.
+
+### Decisões a validar
+
+1. Queremos a **visão semana** (dia a dia) além do Kanban e do calendário?
+2. Adotamos **ciclos mensais** como no Pautta (trabalho organizado por "Ciclo
+   11 / Novembro")?
+3. Um workspace tem **um quadro só** ou **vários quadros/planos** (como as abas
+   do topo)?
+
+---
+
+## Tela 03 — Menu lateral completo do Pautta (GRUPO DON)
+
+**Imagem:** print do menu (celular), legível. URL: `workspace.pautta.app`.
+
+### Menu real (de cima para baixo)
+
+1. Início
+2. Onboarding
+3. Pauta
+4. Criação
+5. Chat
+6. Monitoramento
+7. Geral
+8. Dashboard
+9. On Track
+10. Emblemas
+11. Hall da Fama
+12. Time
+13. Clientes
+14. Ciclos
+15. Tarefas
+16. Academy
+17. Administrativo
+
+### Comparação com os módulos da Virtù
+
+| Pautta         | Virtù (nosso)                         | Situação                            |
+| -------------- | ------------------------------------- | ----------------------------------- |
+| Início         | Início                                | ✅ temos                            |
+| Onboarding     | (Pessoas/processos → Onboarding)      | 🔨 roadmap; vale virar item próprio |
+| Pauta          | Produção / Banco de pautas            | ✅/🔨 (o "quadro" deles)            |
+| Criação        | Estúdio de arte / Criação             | 🔨 roadmap (fase 4+)                |
+| Chat           | Chat                                  | ✅ temos (desenhado)                |
+| Monitoramento  | Acompanhamento/qualidade do publicado | 🔨 roadmap                          |
+| Geral          | (visão geral/consolidada)             | ❓ entender o que é                 |
+| Dashboard      | Relatórios/Dashboard                  | ✅ temos                            |
+| On Track       | Gamificação (OnTrack)                 | ✅ previsto                         |
+| Emblemas       | Gamificação → emblemas                | ✅ previsto (eles separam no menu)  |
+| Hall da Fama   | Gamificação → ranking                 | ✅ previsto (eles separam no menu)  |
+| Time           | Equipe                                | ✅ temos (desenhado)                |
+| Clientes       | Marcas / Clientes                     | ✅ temos                            |
+| Ciclos         | Ciclos nomeados                       | 🔨 confirma o conceito              |
+| Tarefas        | Tarefas                               | ✅ temos (desenhado)                |
+| Academy        | Academy (base de conhecimento)        | 🔨 roadmap                          |
+| Administrativo | Financeiro / Config / Admin           | ❓ entender escopo                  |
+
+### Observações
+
+- **Não há "Calendário", "Aprovação/Portal" nem "Financeiro" como itens**
+  próprios no menu deles → provavelmente ficam **dentro de Pauta/Criação**
+  (aprovação) e dentro de **Administrativo** (financeiro). A validar.
+- Eles **quebram a gamificação em 3 itens** (On Track, Emblemas, Hall da Fama);
+  nós agrupamos em "Gamificação". Decisão de organização.
+- **Ciclos** é item de primeira classe → reforça adotar ciclos mensais.
+
+### Decisões a validar
+
+1. "**Geral**" e "**Administrativo**" — descobrir o que são (ver próximas telas).
+2. Mantemos gamificação **agrupada** (1 módulo) ou **separada** (3 itens)?
+3. "**Criação**" é o estúdio de arte (fazer post/carrossel dentro do sistema)?
