@@ -182,3 +182,67 @@ mensal: o "o que cada pessoa faz em cada dia da semana".
   dentro; detalhar quando vier a tela). → provável casa de Financeiro +
   Configurações/Admin do workspace.
 - **Geral** = o dono vai verificar o que é. (pendente)
+
+---
+
+## Tela 04 — Início do colaborador (home pessoal por papel)
+
+**Imagens:** 4 prints da home do Pautta, usuário "William Castro — Gestor de
+Tráfego". Frases do dono: "as mensagens dos grupos", "e e concluir o nosso".
+
+> **Regra do dono:** a tela de Início do **colaborador** precisa ser **diferente
+> da do gestor**. O colaborador vê **as tarefas dele**, notificações (quando
+> atribuem algo a ele ou o marcam), total de tarefas, concluídas e pendências.
+
+### O que é
+
+A home **pessoal** de quem entra: um painel do próprio trabalho (minhas tarefas +
+minhas notificações), no contexto do **ciclo atual** (ex.: "Ciclo 10 - Outubro").
+Não é a visão gerencial do workspace — é "o meu dia".
+
+### O que dá pra ver
+
+- **Cabeçalho de perfil:** foto, nome, **cargo** (Gestor de Tráfego) e um
+  **medidor de conclusão** (ex.: 67,6%).
+- **Abas:** **Minhas tarefas** | **Notificações** (com contador, ex.: 35).
+- **Cartões de números:** Total de Tarefas (435), Concluídas (294),
+  Pendentes (141), 0 (Rebaixadas?), e um 5º (Futuras?).
+- **Filtros de tarefa:** Para hoje · Atrasadas (1) · Futuras · Todas · Concluídas.
+- **Lista de tarefas:** checkbox + nome da tarefa + **cliente** + **data**
+  (ex.: "Relatório semanal — Palomares Seguros — 19/10/2026").
+- **Notificações** em abas **Minhas | Geral | Lidas**, com tipos:
+  - "Nova mensagem na conversa" (mensagens de grupo) — com origem e "há 10 min"
+  - "Você foi atribuído a um pack"
+  - "Você foi mencionado" (@nome)
+  - origem + tempo relativo em cada uma.
+
+### Módulo(s) da Virtù
+
+- **Início** (precisa virar **sensível ao papel**).
+- **Tarefas** (minhas tarefas, filtros hoje/atrasadas/futuras/concluídas).
+- **Notificações** (atribuição, menção, mensagem de grupo).
+- Usa **Papéis**, **Ciclos**, **Responsável (assignee)** e **Packs**.
+
+### Status
+
+- ⚠️ Nosso Início hoje é a **visão gerencial** (números do workspace) — serve pro
+  gestor, **não** pro colaborador.
+- 🔨 **Home pessoal "Minhas tarefas"** (o que o colaborador vê ao entrar).
+- 🔨 **Notificações** (atribuído/mencionado/mensagem) com abas Minhas/Geral/Lidas.
+- 🔨 **Responsável (assignee)** nas tarefas/conteúdos — pré-requisito de tudo isso.
+- 🔨 **Filtros** por hoje/atrasadas/futuras/concluídas.
+- 🔨 **Medidor de conclusão** por pessoa no ciclo.
+- 🔨 **Packs** (pacote de conteúdos atribuível).
+
+### Decisões a validar
+
+1. **Home por papel:** proponho — todo mundo entra na **home pessoal**
+   ("Minhas tarefas"); **gestor/dono** ganha um **botão/visão "Equipe"**
+   (o painel gerencial atual). Fecha assim?
+2. **Papéis mínimos** para começar: Dono, Gestor, Colaborador — ok? (o cargo
+   "Gestor de Tráfego" é um **cargo/título**, diferente do **papel de permissão**;
+   confirmar que são duas coisas: papel = permissão, cargo = rótulo.)
+3. **Notificações**: no MVP começamos com as **no app** (atribuição + menção).
+   E-mail/WhatsApp ficam pra depois. Ok?
+4. **Pack** = "pacote de X conteúdos de um cliente num período" (nossa lista já
+   prevê). Confirmar que é isso no seu uso.
