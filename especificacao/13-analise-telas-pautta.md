@@ -334,3 +334,24 @@ Entrega · Alterações · Agendamento (+ coluna "Último post").
 - ✅ **Magic Number = prazo do ciclo** (data de fechamento).
 - ⏳ **PENDENTE (decisão grande):** unidade da matriz — check por **conteúdo**
   (cada post) ou por **cliente/mês** (1 linha por cliente). Ainda a definir.
+
+---
+
+## Direção prática (decidido pelo dono: construir já, ajustar depois)
+
+Padrões adotados agora para destravar a construção (todos ajustáveis):
+
+- **Matriz de produção:** check **por conteúdo** (cada post tem suas etapas).
+- **Portal/aprovação:** mantém como está por ora; ajustamos com calma. Referência
+  do Kiiru: aprovação por **link com token sem login** (baixa fricção) + **portal
+  com login**. Publicação nas redes fica para fase 4 (exige Meta/TikTok + ok do dono).
+- **Aprovado →** marca como "a agendar" (não publica sozinho ainda).
+
+### Ordem de construção (fase 1 real)
+
+1. **Responsável (assignee)** em conteúdos/tarefas — base de tudo.
+2. **Início por papel:** "Minhas tarefas" para todos + "Visão da equipe" p/ gestor.
+3. **Tarefas** com filtros (hoje / atrasadas / futuras / concluídas).
+4. **Etapas-checklist** por conteúdo + **Dashboard automático** (%, feitos/pendentes).
+5. **Detalhe do conteúdo** (responsável, prazo, legenda, área, anexos, comentários).
+6. **Notificações in-app** (atribuição + menção).
