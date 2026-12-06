@@ -246,3 +246,14 @@ Não é a visão gerencial do workspace — é "o meu dia".
    E-mail/WhatsApp ficam pra depois. Ok?
 4. **Pack** = "pacote de X conteúdos de um cliente num período" (nossa lista já
    prevê). Confirmar que é isso no seu uso.
+
+### Decisões fechadas (Tela 04) ✅
+
+1. **Home por papel:** todos entram na home pessoal "Minhas tarefas"; gestor/dono
+   tem botão "Visão da equipe" (painel gerencial atual). **Confirmado.**
+2. **Papéis:** Dono · Gestor · Colaborador. **Cargo** (ex.: "Gestor de Tráfego")
+   é rótulo, separado do **papel de permissão**. **Confirmado.**
+3. **Notificações:** **apenas no sistema (in-app)** no início. E-mail/WhatsApp
+   ficam para depois. **Confirmado.**
+4. **Packs:** **fora por enquanto.** As tarefas/conteúdos são atribuídos
+   diretamente ao responsável, sem a camada de "pack" neste momento.
