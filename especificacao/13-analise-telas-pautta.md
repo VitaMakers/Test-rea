@@ -326,3 +326,11 @@ Entrega · Alterações · Agendamento (+ coluna "Último post").
    **cliente/mês** (como na planilha deles, 1 linha por cliente)? — isso muda
    bastante o modelo.
 4. **"Magic Number"**: é o **prazo do ciclo**? Confirmar o significado.
+
+### Decisões (Tela 05)
+
+- ✅ **Etapas-checklist**: adotado (várias etapas marcáveis por item).
+- ✅ **10 etapas padrão** do Pautta como base, **configuráveis por workspace**.
+- ✅ **Magic Number = prazo do ciclo** (data de fechamento).
+- ⏳ **PENDENTE (decisão grande):** unidade da matriz — check por **conteúdo**
+  (cada post) ou por **cliente/mês** (1 linha por cliente). Ainda a definir.
