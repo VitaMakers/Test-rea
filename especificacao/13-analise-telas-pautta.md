@@ -257,3 +257,72 @@ Não é a visão gerencial do workspace — é "o meu dia".
    ficam para depois. **Confirmado.**
 4. **Packs:** **fora por enquanto.** As tarefas/conteúdos são atribuídos
    diretamente ao responsável, sem a camada de "pack" neste momento.
+
+---
+
+## Tela 05 — Pauta (matriz de checklist) + Dashboard que se preenche sozinho
+
+**Imagens:** (1) planilha "PAUTA" cliente × etapa com checkboxes; (2) Dashboard
+derivado com medidores por etapa e "CHECKS POR SETOR"; (3) card institucional do
+Dashboard do Pautta ("reúne todos os indicadores da agência... percentual de
+entregas concluídas"). Pergunta do dono: "tem algo que vai preenchendo
+automaticamente conforme as coisas fluem... é tipo um dashboard."
+
+### O que é (identificado)
+
+O **Dashboard gerencial** alimentado por uma **matriz de produção cliente ×
+etapa**. A "Pauta" é uma grade onde **cada linha é um cliente** e **cada coluna
+é uma etapa**; a equipe **marca o check** de cada etapa concluída. O Dashboard
+agrega esses checks em tempo real: **% geral**, **% por etapa** e contadores.
+
+### Etapas/"setores" vistos (10)
+
+Captação · Edição Fotos · Edição Vídeos · Planejamento · Design · Revisão · PDF ·
+Entrega · Alterações · Agendamento (+ coluna "Último post").
+
+### Indicadores do Dashboard
+
+- **Pauta** (medidor geral, ex.: 0,0% / 81,4%).
+- **Magic Number** = uma **data** (24/04, 24/07) — provável prazo/fechamento do
+  ciclo. **[validar o significado]**
+- **Total**, **Feitos**, **Pendentes** (ex.: 250 / 0 / 250; 3793 / 3278 / 515).
+- **Clientes 100%** (quantos clientes estão totalmente concluídos).
+- **Total de clientes no mês** (ex.: 25).
+- **% por etapa** (um medidor para cada uma das 10 etapas).
+- **Checks por setor**: por etapa, quantos **checks** (feitos) e **pendentes**.
+- Tudo no contexto do **Ciclo** (Ciclo 07 - Julho).
+
+### Diferença-chave para o que construímos
+
+- Nosso Kanban hoje tem **uma etapa única por conteúdo** (Ideia→...→Publicado),
+  **linear**. O Pautta trata produção como **checklist de várias etapas
+  paralelas por cliente/conteúdo** (pode ter Captação feita e Design pendente ao
+  mesmo tempo). É isso que permite o "% por etapa" e o Dashboard automático.
+- Ou seja: além do status/etapa atual, cada conteúdo (ou cliente/mês) tem um
+  **conjunto de etapas marcáveis** independentes.
+
+### Módulo(s) da Virtù
+
+- **Relatórios/Dashboard** (gerencial, % geral e por etapa) — já previsto.
+- **Produção** (modelo de **etapas-checklist** por conteúdo, além do Kanban).
+- Usa **Ciclos** e **Clientes/Marcas**.
+
+### Status
+
+- 🔨 **Etapas-checklist** por conteúdo (Captação, Edição, Design, Revisão, PDF,
+  Entrega, Alterações, Agendamento…) — além da etapa única atual.
+- 🔨 **Dashboard automático**: % geral, % por etapa, Total/Feitos/Pendentes,
+  Clientes 100%, checks por setor — calculado dos checks.
+- 🔨 **Visão matriz** (cliente × etapa) como alternativa ao Kanban.
+
+### Decisões a validar
+
+1. **Modelo de produção:** adotamos as **etapas-checklist** (várias etapas
+   marcáveis por conteúdo) para alimentar o Dashboard? (recomendo sim — é o que
+   faz o número subir sozinho)
+2. **Etapas padrão:** usamos essas 10 do Pautta como base (configuráveis por
+   workspace)? Alguma você tira/acrescenta?
+3. **Unidade da matriz:** o check é por **conteúdo** (cada post) ou por
+   **cliente/mês** (como na planilha deles, 1 linha por cliente)? — isso muda
+   bastante o modelo.
+4. **"Magic Number"**: é o **prazo do ciclo**? Confirmar o significado.
