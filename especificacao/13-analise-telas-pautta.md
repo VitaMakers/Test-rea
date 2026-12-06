@@ -355,3 +355,46 @@ Padrões adotados agora para destravar a construção (todos ajustáveis):
 4. **Etapas-checklist** por conteúdo + **Dashboard automático** (%, feitos/pendentes).
 5. **Detalhe do conteúdo** (responsável, prazo, legenda, área, anexos, comentários).
 6. **Notificações in-app** (atribuição + menção).
+
+---
+
+## Tela 06 — Clientes + integrações por cliente (referência Kiiru)
+
+**Imagens:** lista de clientes do Kiiru (cards com logo, segmento, tarefas no mês,
+projetos ativos, atrasadas) + detalhe do cliente com **INTEGRAÇÕES** (Instagram,
+TikTok, Facebook, YouTube, LinkedIn, Threads, X — "conectada/não conectado") e
+ações rápidas (Produção, Calendário, Faturamento, Grupos WhatsApp).
+
+> **Pedido do dono:** cada cliente que entra deve ter as **conexões das redes
+> sociais dele**, seu **portal individual** e seu **feed individual**, como no Kiiru.
+
+### Como é no Kiiru (do mapa)
+
+- Marca/cliente com contatos, metas, datas, pastas, acessos, responsáveis.
+- Publicação: Instagram + TikTok diretos + parceiros (Post for Me, Zernio, Bundle).
+- Portal `/portal/:slug`: painel, aprovações, calendário, feed, briefings,
+  arquivos, faturas, marca. Prévia do feed `/preview/feed/:slug`.
+
+### O que dá pra construir AGORA (sem API externa)
+
+- **Detalhe do cliente** (marca): header, segmento, contatos, responsáveis.
+- **Registro de redes sociais por cliente**: lista das 7 redes com @/URL e
+  **status** (conectada/não) — como **cadastro/referência** (guardamos o @, não
+  a senha).
+- **Portal individual** por cliente: link + PIN, mostrando aprovações/feed/arquivos.
+- **Feed individual**: grade estilo Instagram dos conteúdos planejados do cliente.
+- **Ações rápidas** por cliente: Produção e Calendário filtrados por ele.
+
+### O que é FASE 4 (depende de API externa + autorização)
+
+- **Conexão real via OAuth** (Meta p/ Instagram+Facebook, TikTok, etc.) — exige
+  registrar app, aprovação da plataforma e **autorização explícita do dono**.
+- **Publicar/agendar de verdade** nas redes.
+- **Grupos WhatsApp** (API oficial) e **Faturamento/Asaas**.
+- Regra de segurança: **nunca** conectar/postar numa conta real sem a API
+  oficial configurada e autorização explícita.
+
+### Decisão a validar
+
+- No MVP, **"conectar" = cadastro/referência** (guardamos @ e status), e a
+  **conexão real + publicação** fica para a fase 4. Confirmar que começamos assim.
