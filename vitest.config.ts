@@ -56,7 +56,14 @@ const PROJECT_POLICIES = {
     // sharing their immutable module graph avoids per-file startup work.
     isolate: false,
   },
-  boundary: { pool: "forks" as const, maxWorkers: MAX_TEST_WORKERS },
+  boundary: {
+    pool: "forks" as const,
+    maxWorkers: MAX_TEST_WORKERS,
+    // macOS-gated cases shell out to real Apple tooling (ibtool, xcrun,
+    // hdiutil). They are skipped on Linux and run only on the macOS lane,
+    // where they are slower than the shared 30s default allows.
+    testTimeout: 60_000,
+  },
   "cli-boundary": {
     pool: "forks" as const,
     maxWorkers: MAX_TEST_WORKERS,
@@ -66,6 +73,9 @@ const PROJECT_POLICIES = {
     // Long-lived workers should collect temporary command/schema allocations
     // before their two heaps compete with the real CLI child processes.
     execArgv: ["--max-old-space-size=384"],
+    // Same macOS real-tool cases, driven through the built CLI subprocess, so
+    // they need the same widened deadline on the macOS lane.
+    testTimeout: 60_000,
   },
   "process-boundary": {
     pool: "forks" as const,
