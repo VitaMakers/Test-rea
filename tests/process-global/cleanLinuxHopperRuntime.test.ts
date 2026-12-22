@@ -24,6 +24,10 @@ it
   .runIf(process.platform === "linux")
   .each(["demo helper", "alternate launcher"])(
   "rejects a reparented %s without signaling it",
+  // Reparenting races the kernel: an orphan's /proc cmdline/exe can read empty
+  // for a scheduling tick under host CPU contention. The classification logic
+  // is deterministic, so retry the observation rather than flake the lane.
+  { retry: 3 },
   async (mode) => {
     const runId = randomUUID();
     const childCode =

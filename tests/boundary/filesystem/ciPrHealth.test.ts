@@ -406,10 +406,15 @@ it("public CLI uses only GET and produces a report from fixture GitHub responses
   const ghCalls = join(fixture.directory, "gh-calls.jsonl");
   const ghResponse = join(fixture.directory, "gh-response.json");
   const fakeGh = join(fixture.fakeBin, "gh");
+  // The subprocess reporter uses the real wall clock, so keep the pull within
+  // its recency window relative to now rather than a fixed date that ages out.
+  const recentlyCreatedAt = new Date(Date.now() - 24 * 60 * 60 * 1000)
+    .toISOString()
+    .slice(0, 10);
   await writeFile(
     ghResponse,
     JSON.stringify([
-      [rawPull(51, { mergeable: true })],
+      [rawPull(51, { mergeable: true, created_at: recentlyCreatedAt })],
       { total_count: 0, workflow_runs: [] },
     ]),
   );
