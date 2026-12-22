@@ -309,7 +309,8 @@
       "oxfmt",
       "oxlint --fix"
     ],
-    "*.{json,md,yml,yaml}": "oxfmt --no-error-on-unmatched-pattern"
+    "*.{json,md,yml,yaml}": "oxfmt --no-error-on-unmatched-pattern",
+    "*.{html,css}": "oxfmt --no-error-on-unmatched-pattern"
   },
   "dependencies": {
     "@babel/parser": "8.0.4",

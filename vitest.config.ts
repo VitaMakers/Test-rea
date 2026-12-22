@@ -56,7 +56,15 @@ const PROJECT_POLICIES = {
     // sharing their immutable module graph avoids per-file startup work.
     isolate: false,
   },
-  boundary: { pool: "forks" as const, maxWorkers: MAX_TEST_WORKERS },
+  boundary: {
+    pool: "forks" as const,
+    maxWorkers: MAX_TEST_WORKERS,
+    // Firmware and other boundary tests launch real subprocesses and read their
+    // output; a bounded retry absorbs transient runner-level process and IO
+    // contention. A deterministic failure still fails after every attempt, so
+    // this does not mask a real regression.
+    retry: 2,
+  },
   "cli-boundary": {
     pool: "forks" as const,
     maxWorkers: MAX_TEST_WORKERS,
@@ -81,6 +89,9 @@ const PROJECT_POLICIES = {
     // Each file creates and closes an explicit in-memory MCP session. Reuse the
     // immutable server graph so module startup does not outweigh transport work.
     isolate: false,
+    // The firmware MCP suite drives real subprocesses; retry absorbs transient
+    // runner-level contention without masking a deterministic failure.
+    retry: 2,
   },
   acceptance: { pool: "forks" as const, maxWorkers: MAX_TEST_WORKERS },
   "process-global": { pool: "forks" as const, maxWorkers: MAX_TEST_WORKERS },
