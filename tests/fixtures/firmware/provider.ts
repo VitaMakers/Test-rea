@@ -1,5 +1,6 @@
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { realpathSync } from "node:fs";
 import { access, rm, writeFile } from "node:fs/promises";
 import { expect, onTestFinished } from "vitest";
 import { createFirmwareAnalysisProvider } from "../../../src/composition/firmware.js";
@@ -20,19 +21,24 @@ export const firmwareFixture = async (mode = "normal", banner?: string) => {
     args: readonly string[];
   }[] = [];
   let cleanupUnverified = mode === "cleanup-failure";
+  const binwalkCommand = "/usr/bin/true";
+  // resolveFirmwareCommand realpaths the configured command before launch, so
+  // identify the engine by matching that resolved path rather than a fragile
+  // "/true" suffix. On runner images where /usr/bin/true resolves to a file not
+  // named "true", a suffix check misclassifies binwalk as unblob and the
+  // version banner is rejected.
+  const binwalkResolved = realpathSync(binwalkCommand);
   const provider = createFirmwareAnalysisProvider(
     {
       ...process.env,
-      REA_BINWALK_COMMAND: "/usr/bin/true",
+      REA_BINWALK_COMMAND: binwalkCommand,
       REA_UNBLOB_COMMAND: process.execPath,
     },
     async (options) => {
       const start = options.arguments.indexOf("--") + 2;
       const args = options.arguments.slice(start);
       const engine =
-        options.arguments[start - 1]?.endsWith("/true") === true
-          ? "binwalk"
-          : "unblob";
+        options.arguments[start - 1] === binwalkResolved ? "binwalk" : "unblob";
       const spawned = await spawnOwnedProviderProcess({
         ...options,
         command: process.execPath,
