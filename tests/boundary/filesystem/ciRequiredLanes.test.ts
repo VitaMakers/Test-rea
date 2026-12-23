@@ -552,3 +552,49 @@ it("fails fast only for ordinary PR matrices and rejects partial portable feedba
     });
   }
 });
+
+it("keeps macOS lanes best-effort while real Linux package failures still block", async () => {
+  const { needs } = await requiredNeeds();
+  const flags = await scopeFlags();
+  const base = (overrides: Record<string, { result: string }>) => ({
+    ...Object.fromEntries(needs.map((name) => [name, { result: "success" }])),
+    changes: {
+      result: "success",
+      outputs: {
+        ...Object.fromEntries(flags.map((flag) => [flag, "false"])),
+        tier: "fast",
+        code: "true",
+        runtime: "true",
+        apple: "true",
+      },
+    },
+    ...overrides,
+  });
+  const run = (jobs: Record<string, unknown>) =>
+    executeWorkflowFixture(
+      process.execPath,
+      [
+        fileURLToPath(
+          new URL("../../../scripts/ci/required.mjs", import.meta.url),
+        ),
+      ],
+      { env: { ...process.env, CI_JOBS: JSON.stringify(jobs) } },
+    );
+  // The real Apple E2E lane reports but never blocks the gate, and a
+  // runner-starved package leg surfaces as a bare `cancelled` that must pass.
+  for (const result of ["failure", "cancelled"])
+    await expect(
+      run(base({ "apple-artifacts": { result } })),
+    ).resolves.toMatchObject({ stderr: "" });
+  await expect(
+    run(base({ "package-e2e": { result: "cancelled" } })),
+  ).resolves.toMatchObject({ stderr: "" });
+  // A genuine Linux package failure still aggregates to `failure` (ranked above
+  // a darwin cancellation) and must keep blocking the required gate.
+  await expect(
+    run(base({ "package-e2e": { result: "failure" } })),
+  ).rejects.toMatchObject({
+    code: 1,
+    stderr: expect.stringContaining("package-e2e"),
+  });
+});

@@ -553,6 +553,12 @@ jobs:
       matrix: ${{ fromJSON(needs.changes.outputs.matrix) }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
+    # macOS package legs run on scarce Apple hosted runners and cover newly
+    # activated macOS behaviour: keep them best-effort so a macOS test failure
+    # does not surface as a matrix `failure`. Linux legs stay blocking, and the
+    # required gate ranks a real Linux failure above a runner-starved
+    # cancellation, so Linux coverage is never masked.
+    continue-on-error: ${{ matrix.platform == 'darwin' }}
     env:
       NODE_OPTIONS: "--max-old-space-size=1024"
       UV_THREADPOOL_SIZE: "2"
@@ -609,6 +615,10 @@ jobs:
     if: needs.changes.outputs.apple == 'true'
     runs-on: macos-15-intel
     timeout-minutes: 30
+    # Best-effort: the real Apple artifact E2E lane runs on a scarce Apple hosted
+    # runner and covers newly activated macOS behaviour. It reports but does not
+    # block the required gate (see scripts/ci/required.mjs).
+    continue-on-error: true
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0

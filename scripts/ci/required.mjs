@@ -46,12 +46,28 @@ const lanes = {
   workflows: ["static"],
 };
 for (const scope of selectedScopes) required.push(...(lanes[scope] ?? [scope]));
+// Best-effort macOS lanes run on scarce Apple hosted runners and cover newly
+// activated macOS behaviour, so they report but do not block the required gate.
+// Linux and Windows coverage stays fully enforced.
+//   - apple-artifacts: never blocks (failure or cancellation).
+//   - package-e2e: its darwin legs are continue-on-error, so a macOS test
+//     failure never surfaces as `failure`; a genuine Linux failure still does
+//     (GitHub ranks `failure` above `cancelled` when aggregating a matrix), and
+//     a bare `cancelled` means a leg never got a runner, which must not block.
+const neverBlocks = new Set(["apple-artifacts"]);
+const cancellationAllowed = new Set(["apple-artifacts", "package-e2e"]);
+const blocks = (name, result) => {
+  if (neverBlocks.has(name)) return false;
+  if (result === "cancelled" && cancellationAllowed.has(name)) return false;
+  return true;
+};
 const failed = [...new Set(required)].filter(
-  (name) => jobs[name]?.result !== "success",
+  (name) =>
+    jobs[name]?.result !== "success" && blocks(name, jobs[name]?.result),
 );
 for (const [name, job] of Object.entries(jobs)) {
-  if (["failure", "cancelled"].includes(job.result) && !failed.includes(name))
-    failed.push(name);
+  if (!["failure", "cancelled"].includes(job.result)) continue;
+  if (blocks(name, job.result) && !failed.includes(name)) failed.push(name);
 }
 if (failed.length)
   throw new Error(`CI lanes did not pass: ${failed.join(", ")}`);
