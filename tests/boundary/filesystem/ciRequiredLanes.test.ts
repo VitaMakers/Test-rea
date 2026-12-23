@@ -581,14 +581,16 @@ it("keeps macOS lanes best-effort while real Linux package failures still block"
       { env: { ...process.env, CI_JOBS: JSON.stringify(jobs) } },
     );
   // The real Apple E2E lane reports but never blocks the gate, and a
-  // runner-starved package leg surfaces as a bare `cancelled` that must pass.
-  for (const result of ["failure", "cancelled"])
+  // runner-starved package leg surfaces as `cancelled` or `abandoned` (the
+  // aggregated result GitHub reports when a matrix leg never gets a runner).
+  for (const result of ["failure", "cancelled", "abandoned"])
     await expect(
       run(base({ "apple-artifacts": { result } })),
     ).resolves.toMatchObject({ stderr: "" });
-  await expect(
-    run(base({ "package-e2e": { result: "cancelled" } })),
-  ).resolves.toMatchObject({ stderr: "" });
+  for (const result of ["cancelled", "abandoned"])
+    await expect(
+      run(base({ "package-e2e": { result } })),
+    ).resolves.toMatchObject({ stderr: "" });
   // A genuine Linux package failure still aggregates to `failure` (ranked above
   // a darwin cancellation) and must keep blocking the required gate.
   await expect(

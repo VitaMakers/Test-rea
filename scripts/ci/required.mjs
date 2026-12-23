@@ -55,10 +55,15 @@ for (const scope of selectedScopes) required.push(...(lanes[scope] ?? [scope]));
 //     (GitHub ranks `failure` above `cancelled` when aggregating a matrix), and
 //     a bare `cancelled` means a leg never got a runner, which must not block.
 const neverBlocks = new Set(["apple-artifacts"]);
-const cancellationAllowed = new Set(["apple-artifacts", "package-e2e"]);
+const runnerStarvationAllowed = new Set(["apple-artifacts", "package-e2e"]);
+// A matrix leg that never secures a runner surfaces in the aggregated needs
+// result as `abandoned` (the leg's own conclusion is `cancelled`); treat both as
+// the runner-starvation signal that best-effort macOS lanes tolerate.
+const runnerStarved = (result) =>
+  result === "cancelled" || result === "abandoned";
 const blocks = (name, result) => {
   if (neverBlocks.has(name)) return false;
-  if (result === "cancelled" && cancellationAllowed.has(name)) return false;
+  if (runnerStarved(result) && runnerStarvationAllowed.has(name)) return false;
   return true;
 };
 const failed = [...new Set(required)].filter(
@@ -66,7 +71,7 @@ const failed = [...new Set(required)].filter(
     jobs[name]?.result !== "success" && blocks(name, jobs[name]?.result),
 );
 for (const [name, job] of Object.entries(jobs)) {
-  if (!["failure", "cancelled"].includes(job.result)) continue;
+  if (!["failure", "cancelled", "abandoned"].includes(job.result)) continue;
   if (blocks(name, job.result) && !failed.includes(name)) failed.push(name);
 }
 if (failed.length)
