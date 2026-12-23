@@ -182,7 +182,13 @@ itWithCaptureCapability(
       return wallReads === 1 ? wallStart : wallStart - 60_000 + wallReads;
     });
     const controller = new AbortController();
-    const fallback = setTimeout(() => controller.abort(), 1_500);
+    // Last-resort guard: a working 100ms deadline is monotonic and completes
+    // (spawn, SIGKILL, finalization) in well under a second on an idle host,
+    // but a loaded macOS Intel runner needs more headroom. Keep the fallback
+    // generous so it never pre-empts a healthy capture, while still aborting a
+    // genuinely broken deadline (which, using the reversed wall clock, would
+    // hang) so the reason resolves to "cancelled" and the assertion fails.
+    const fallback = setTimeout(() => controller.abort(), 8_000);
     try {
       const result = await captureProcessScenario(
         parseProcessScenario({
@@ -202,7 +208,7 @@ itWithCaptureCapability(
       now.mockRestore();
     }
   },
-  10_000,
+  15_000,
 );
 
 itWithCaptureCapability(
