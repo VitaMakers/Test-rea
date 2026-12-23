@@ -59,6 +59,12 @@ it.skipIf(process.platform === "win32").each([
   },
 ])(
   "returns typed cancellation and exit 130 after SIGINT through $command during $phase",
+  // SIGINT is sent when the target phase's progress event is observed, but the
+  // final `hash_javascript_application_evidence` phase does almost no work after
+  // that event, so on a fast or loaded runner the process can finish and exit 0
+  // before the signal is delivered. The cancellation contract is deterministic
+  // once the signal lands, so retry the race rather than flake the lane.
+  { retry: 4 },
   async ({ command, phase, parsedFiles }) => {
     const root = await createTestTempDirectory("rea-cli-js-cancellation-");
     await writeFile(join(root, "main.js"), "export const observed = 1;\n");
